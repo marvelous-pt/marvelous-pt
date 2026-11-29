@@ -9,7 +9,6 @@
 ₊ ꒰🌈꒱ ⋮〢WELCOME TO MARVELOUS TOWN 𝜗𝜚 ‧₊˚. <br>
 ︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶<br>
   🖍️ ⸝⸝⸝•˙┆Nominate yourself and/or others using the  <a href="https://marvelous.atabook.org" rel="nofollow">新book</a>┆ּꉹׄ🦄 ᩧᮬ <br> 
-🍨.˚𓏼 LAST UPDATED: NOVEMBER 27TH, 2026 ! ₊˙⊹ 🍭
   </p>
   <p align="center">
 ฅ^•ﻌ•^ฅ RULES . 🌈 . ♡ <br> 

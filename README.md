@@ -15,6 +15,7 @@
 No Drama, No Spamming, First Come First Serve Basis. <br>
 Type your GitHub User correctly or else I can't add you. <br>
 This Layout was made custom by me, please don't use/steal anything from here! <br>
+If a ship makes me uncomfortable, I won't accept your nomination. Sorry. My account = My Rules. <br>
 NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
     <br>
 <img src="https://64.media.tumblr.com/f9a0879178d9b88c3f068944f3def8a0/43ace2e42da0bbdb-59/s2048x3072/bed99cad182651fd9d544aaf91a8444d3ff59a4c.gifv" width="50%" height="100%"/>
@@ -162,7 +163,7 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
   <br>
 <a href="https://github.com/DucksEatBreads" rel="nofollow">@DucksEatBreads</a> is Pony Town's John Jones (ᴅᴄ) ! <br>
   <br>
-<a href="https://github.com/armaangelus" rel="nofollow">@armaangelus</a> is Pony Town's Pete Wentz (Fᴀʟʟ ᴏᴜᴛ ʙᴏʏ) ! <br>
+<a href="https://github.com/armaangeIus" rel="nofollow">@armaangeIus</a> is Pony Town's Pete Wentz (Fᴀʟʟ ᴏᴜᴛ ʙᴏʏ) ! <br>
   <br>
 <a href="https://github.com/timidcandle" rel="nofollow">@timidcandle</a> is Pony Town's Waxwell (ᴅᴀɴᴅʏ's ᴡᴏʀʟᴅ) ! <br>
   <br>
@@ -181,6 +182,24 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
 <a href="https://github.com/TheLongLongHoliday" rel="nofollow">@TheLongLongHoliday</a> is Pony Town's Lt. Commander Data (sᴛᴀʀ ᴛʀᴇᴋ) ! <br>
   <br>
 <a href="https://github.com/Avery-whatsinyourinventory" rel="nofollow">@Avery-whatsinyourinventory</a> is Pony Town's Coldified  (ᴍᴄʏᴛ) ! <br>
+  <br>
+<a href="https://github.com/tellthatmick" rel="nofollow">@tellthatmick</a> is Pony Town's Timothy Wright (Mᴀʀʙʟᴇ Hᴏʀɴᴇᴛs) ! <br>
+  <br>
+<a href="https://github.com/Xylerrrr" rel="nofollow">@Xylerrrr</a> is Pony Town's Sword (ᴘʜɪɢʜᴛɪɴɢ!) ! <br>
+  <br>
+<a href="https://github.com/metalengineers" rel="nofollow">@metalengineers</a> is Pony Town's Jonathan Crane (ᴅᴄ) ! <br>
+  <br>
+<a href="https://github.com/sweetdovey" rel="nofollow">@sweetdovey</a> is Pony Town's One (ʙғᴅɪ) ! <br>
+  <br>
+<a href="https://github.com/Xenophania" rel="nofollow">@Xenophania</a> is Pony Town's Xenophanes (sᴏɴɪᴄ.ᴇxᴇ) ! <br>
+  <br>
+<a href="https://github.com/doomspiredefense" rel="nofollow">@doomspiredefense</a> is Pony Town's Dessa (ᴅᴀɴᴅʏ's ᴡᴏʀʟᴅ) ! <br>
+  <br>
+<a href="https://github.com/Y1NGXING" rel="nofollow">@Y1NGXING</a> is Pony Town's Blade (ʜᴏɴᴋᴀɪ sᴛᴀʀ ʀᴀɪʟ) ! <br>
+  <br>
+<a href="https://github.com/felixylixywoah" rel="nofollow">@felixylixywoah</a> is Pony Town's Felix (ᴘɪɢɢʏ) ! <br>
+  <br>
+<a href="https://github.com/felixylixywoah" rel="nofollow">@felixylixywoah</a> is Pony Town's The Machine Herald (ʟᴇᴀɢᴜᴇ ᴏғ ʟᴇɢᴇɴᴅs) ! <br>
 
 <p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/Ship.png" width="30%" height="100%"/><br>
@@ -235,6 +254,10 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
 <a href="https://github.com/endless-cycles" rel="nofollow">@endless-cycles</a> is the #1 Majin Sonic x Lord X Shipper ! <br>
   <br>
 <a href="https://github.com/TheLongLongHoliday" rel="nofollow">@TheLongLongHoliday</a> is the #1 Julian Bashir x Elim Garak Shipper ! <br>
+  <br>
+<a href="https://github.com/felixylixywoah" rel="nofollow">@felixylixywoah</a> is the #1 Felix x Katie Shipper ! <br>
+  <br>
+<a href="https://github.com/Xenophania" rel="nofollow">@Xenophania</a> is the #1 Xeno x Sonic Shipper ! <br>
 
 <p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/MrvlTop.png" width="60%" height="100%"/><br>

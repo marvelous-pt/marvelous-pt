@@ -199,7 +199,21 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
   <br>
 <a href="https://github.com/felixylixywoah" rel="nofollow">@felixylixywoah</a> is Pony Town's Felix (ᴘɪɢɢʏ) ! <br>
   <br>
-<a href="https://github.com/felixylixywoah" rel="nofollow">@felixylixywoah</a> is Pony Town's The Machine Herald (ʟᴇᴀɢᴜᴇ ᴏғ ʟᴇɢᴇɴᴅs) ! <br>
+<a href="https://github.com/KayleighJudas" rel="nofollow">@KayleighJudas</a> is Pony Town's The Machine Herald (ʟᴇᴀɢᴜᴇ ᴏғ ʟᴇɢᴇɴᴅs) ! <br>
+  <br>
+<a href="https://github.com/R3QUI3MSINN3R" rel="nofollow">@R3QUI3MSINN3R</a> is Pony Town's Pizza Guy (ᴘɪᴢᴢᴀ ɢᴀᴍᴇ ʙᴇᴛᴀ) ! <br>
+  <br>
+<a href="https://github.com/D3V0TION" rel="nofollow">@D3V0TION</a> is Pony Town's Ivan (ʙᴀᴅ ᴛʜɪɴɢs) ! <br>
+  <br>
+<a href="https://github.com/solomonsassistant" rel="nofollow">@solomonsassistant</a> is Pony Town's Solomon (ᴏʙᴇʏ ᴍᴇ) ! <br>
+  <br>
+<a href="https://github.com/NARCISSISTICPERSONALITYDISORDER" rel="nofollow">@NARCISSISTICPERSONALITYDISORDER</a> is Pony Town's Diego Brando (ᴊᴏᴊᴏ's ʙɪᴢᴀʀʀᴇ ᴀᴅᴠᴇɴᴛᴜʀᴇ) ! <br>
+  <br>
+<a href="https://github.com/G3RMA" rel="nofollow">@G3RMA</a> is Pony Town's Vinsmoke Reiju (ᴏɴᴇ ᴘɪᴇᴄᴇ) ! <br>
+  <br>
+<a href="https://github.com/Ajolotee10" rel="nofollow">@Ajolotee10</a> is Pony Town's Protagonist/Archie (ᴀᴜᴛʜᴏʀ's ᴘʀᴏᴛᴀɢᴏɴɪsᴛ) ! <br>
+  <br>
+<a href="https://github.com/angeldearest" rel="nofollow">@angeldearest</a> is Pony Town's Castiel Novak (sᴜᴘᴇʀɴᴀᴛᴜʀᴀʟ) ! <br>
 
 <p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/Ship.png" width="30%" height="100%"/><br>
@@ -258,6 +272,10 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
 <a href="https://github.com/felixylixywoah" rel="nofollow">@felixylixywoah</a> is the #1 Felix x Katie Shipper ! <br>
   <br>
 <a href="https://github.com/Xenophania" rel="nofollow">@Xenophania</a> is the #1 Xeno x Sonic Shipper ! <br>
+  <br>
+<a href="https://github.com/NARCISSISTICPERSONALITYDISORDER" rel="nofollow">@NARCISSISTICPERSONALITYDISORDER</a> is the #1 Diego Brando x Johnny Joestar Shipper ! <br>
+  <br>
+<a href="https://github.com/Ajolotee10" rel="nofollow">@Ajolotee10</a> is the #1 Author x Protagonist Shipper ! <br>
 
 <p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/MrvlTop.png" width="60%" height="100%"/><br>

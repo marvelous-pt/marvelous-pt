@@ -95,7 +95,7 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
   <br>
 <a href="https://github.com/S9okeishere" rel="nofollow">@S9okeishere</a> is Pony Town's Commander_ (UUSMP) ! <br>
   <br>
-<a href="https://github.com/sextaping" rel="nofollow">@sextaping</a> is Pony Town's Joey Jordison (Sʟɪᴘᴋɴᴏᴛ) ! <br>
+<a href="https://github.com/faintangel" rel="nofollow">@faintangel</a> is Pony Town's Joey Jordison (Sʟɪᴘᴋɴᴏᴛ) ! <br>
   <br>
 <a href="https://github.com/RadiantCity" rel="nofollow">@RadiantCity</a> is Pony Town's Iqie (Iɴsᴏᴍɴɪᴀᴄᴋs) ! <br>
   <br>
@@ -214,6 +214,26 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
 <a href="https://github.com/Ajolotee10" rel="nofollow">@Ajolotee10</a> is Pony Town's Protagonist/Archie (ᴀᴜᴛʜᴏʀ's ᴘʀᴏᴛᴀɢᴏɴɪsᴛ) ! <br>
   <br>
 <a href="https://github.com/angeldearest" rel="nofollow">@angeldearest</a> is Pony Town's Castiel Novak (sᴜᴘᴇʀɴᴀᴛᴜʀᴀʟ) ! <br>
+  <br>
+<a href="https://github.com/NikaMokochi" rel="nofollow">@NikaMokochi</a> is Pony Town's Pizza Guy (ᴘɪᴢᴢᴀ ɢᴀᴍᴇ ʙᴇᴛᴀ) ! <br>
+  <br>
+<a href="https://github.com/farronhart" rel="nofollow">@farronhart</a> is Pony Town's Evan Townshend (Fɪɴᴀʟ Fᴀɴᴛᴀsʏ) ! <br>
+  <br>
+<a href="https://github.com/dollachyreiss" rel="nofollow">@dollachyreiss</a> is Pony Town's Rafayel (ʟᴀᴅs) ! <br>
+  <br>
+<a href="https://github.com/cholisztt" rel="nofollow">@cholisztt</a> is Pony Town's Ludwig Van Beethoven ! <br>
+  <br>
+<a href="https://github.com/MxPuzzles" rel="nofollow">@MxPuzzles</a> is Pony Town's Mr. Puzzles (Cᴀʟʟɪɴɢ Aʟʟ Vɪʟʟᴀɪɴs/SMG4) ! <br>
+  <br>
+<a href="https://github.com/mrfluix" rel="nofollow">@mrfluix</a> is Pony Town's Fluixon (MCRP/MCYT) ! <br>
+  <br>
+<a href="https://github.com/Aspenolia" rel="nofollow">@Aspenolia</a> is Pony Town's Azurewrath/Aspen (ғᴏʀsᴀᴋᴇɴ) ! <br>
+  <br>
+<a href="https://github.com/skyesogoofy" rel="nofollow">@skyesogoofy</a> is Pony Town's The Hood / Parker Robbins (ᴍᴀʀᴠᴇʟ) ! <br>
+  <br>
+<a href="https://github.com/mydearmeIancholy" rel="nofollow">@mydearmeIancholy</a> is Pony Town's Power (ᴄʜᴀɪɴsᴀᴡ ᴍᴀɴ) ! <br>
+  <br>
+<a href="https://github.com/NocturnalWhisper" rel="nofollow">@NocturnalWhisper</a> is Pony Town's Skid's Dad (Sᴘᴏᴏᴋʏ Mᴏɴᴛʜ) ! <br>
 
 <p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/Ship.png" width="30%" height="100%"/><br>
@@ -276,6 +296,12 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
 <a href="https://github.com/NARCISSISTICPERSONALITYDISORDER" rel="nofollow">@NARCISSISTICPERSONALITYDISORDER</a> is the #1 Diego Brando x Johnny Joestar Shipper ! <br>
   <br>
 <a href="https://github.com/Ajolotee10" rel="nofollow">@Ajolotee10</a> is the #1 Author x Protagonist Shipper ! <br>
+  <br>
+<a href="https://github.com/kiwiconiccc" rel="nofollow">@kiwiconiccc</a> is the #1 Mohammed Avdol x Jean Pierre Polnareff Shipper ! <br>
+  <br>
+<a href="https://github.com/dollachyreiss" rel="nofollow">@dollachyreiss</a> is the #1 Yeo-woon x Shin Hae-in Shipper ! <br>
+  <br>
+<a href="https://github.com/MxPuzzles" rel="nofollow">@MxPuzzles</a> is the #1 Mr. Puzzles x Mr. Wpnz Shipper ! <br>
 
 <p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/MrvlTop.png" width="60%" height="100%"/><br>

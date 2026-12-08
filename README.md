@@ -121,7 +121,7 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
   <br>
 <a href="https://github.com/UNLEASH-NOLI" rel="nofollow">@UNLEASH-NOLI</a> is Pony Town's Noli (ʀᴏʙʟᴏx) ! <br>
   <br>
-<a href="https://github.com/broflovskii" rel="nofollow">@broflovskii</a> is Pony Town's Stan Marsh (sᴏᴜᴛʜ ᴘᴀʀᴋ) ! <br>
+<a href="https://github.com/bruhflovski" rel="nofollow">@bruhflovski</a> is Pony Town's Stan Marsh (sᴏᴜᴛʜ ᴘᴀʀᴋ) ! <br>
   <br>
 <a href="https://github.com/cosmooirl" rel="nofollow">@cosmooirl</a> is Pony Town's Curse the Hedgehog (Cᴜʀsᴇ Oғ X) ! <br>
   <br>
@@ -234,6 +234,30 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
 <a href="https://github.com/mydearmeIancholy" rel="nofollow">@mydearmeIancholy</a> is Pony Town's Power (ᴄʜᴀɪɴsᴀᴡ ᴍᴀɴ) ! <br>
   <br>
 <a href="https://github.com/NocturnalWhisper" rel="nofollow">@NocturnalWhisper</a> is Pony Town's Skid's Dad (Sᴘᴏᴏᴋʏ Mᴏɴᴛʜ) ! <br>
+  <br>
+<a href="https://github.com/sa9arata" rel="nofollow">@sa9arata</a> is Pony Town's Saparata [ᴍʏᴄᴛ] ! <br>
+  <br>
+<a href="https://github.com/Jeverus" rel="nofollow">@Jeverus</a> is Pony Town's Slasher [ғᴏʀsᴀᴋᴇɴ] ! <br>
+  <br>
+<a href="https://github.com/CraigTvcker" rel="nofollow">@CraigTvcker</a> is Pony Town's Craig Tucker [sᴏᴜᴛʜ ᴘᴀʀᴋ] ! <br>
+  <br>
+<a href="https://github.com/popfetti" rel="nofollow">@popfetti</a> is Pony Town's Poppy [ᴅᴀɴᴅʏ's ᴡᴏʀʟᴅ] ! <br>
+  <br>
+<a href="https://github.com/MASTEROFMETAL" rel="nofollow">@MASTEROFMETAL</a> is Pony Town's Draco & Chester [ʙʀᴀᴡʟ sᴛᴀʀs] ! <br>
+  <br>
+<a href="https://github.com/saiiyori" rel="nofollow">@saiiyori</a> is Pony Town's Toko Fukawaa [ᴅᴀɴɢᴀɴʀᴏɴᴘᴀ] ! <br>
+  <br>
+<a href="https://github.com/v0xtekz" rel="nofollow">@v0xtekz</a> is Pony Town's Vox [ʜᴀᴢʙɪɴ ʜᴏᴛᴇʟ] ! <br>
+  <br>
+<a href="https://github.com/GET-HAXX3D" rel="nofollow">@GET-HAXX3D</a> is Pony Town's 007n7 [ʀᴏʙʟᴏx] ! <br>
+  <br>
+<a href="https://github.com/disorderlyfashion" rel="nofollow">@disorderlyfashion</a> is Pony Town's Squirrelflight [ᴡᴀʀʀɪᴏʀ ᴄᴀᴛs] ! <br>
+  <br>
+<a href="https://github.com/alfiepennyworth" rel="nofollow">@alfiepennyworth</a> is Pony Town's Alfred Pennyworth [ᴅᴄ] ! <br>
+  <br>
+<a href="https://github.com/lovelydrug" rel="nofollow">@lovelydrug</a> is Pony Town's Jumperwho [ᴜɴsᴛᴀʙʟᴇ sᴍᴘ] ! <br>
+  <br>
+<a href="https://github.com/wes-borland" rel="nofollow">@wes-borland</a> is Pony Town's Wes Borland [ʟɪᴍᴘ ʙɪᴢᴋɪᴛ] ! <br>
 
 <p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/Ship.png" width="30%" height="100%"/><br>
@@ -302,6 +326,18 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
 <a href="https://github.com/dollachyreiss" rel="nofollow">@dollachyreiss</a> is the #1 Yeo-woon x Shin Hae-in Shipper ! <br>
   <br>
 <a href="https://github.com/MxPuzzles" rel="nofollow">@MxPuzzles</a> is the #1 Mr. Puzzles x Mr. Wpnz Shipper ! <br>
+  <br>
+<a href="https://github.com/popfetti" rel="nofollow">@popfetti</a> is the #1 Poppy x Yatta Shipper ! <br>
+  <br>
+<a href="https://github.com/GET-HAXXED" rel="nofollow">@GET-HAXXED</a> & <a href="https://github.com/UNLEASH-NOLI" rel="nofollow">@UNLEASH-NOLI</a> are the #1 007n7 x Noli Shippers ! <br>
+  <br>
+<a href="https://github.com/disorderlyfashion" rel="nofollow">@disorderlyfashion</a> is the #1 Mafioso x Elliot Shipper ! <br>
+  <br>
+<a href="https://github.com/alfiepennyworth" rel="nofollow">@alfiepennyworth</a> is the #1 Thomas Wayne x Martha Wayne x Alfred Pennyworth Shipper ! <br>
+  <br>
+<a href="https://github.com/Jeverus" rel="nofollow">@Jeverus</a> is the #1 Guest 1337 x Slasher Shipper ! <br>
+  <br>
+<a href="https://github.com/MASTEROFMETAL" rel="nofollow">@MASTEROFMETAL</a> is the #1 Draco x Chester Shipper ! <br>
 
 <p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/MrvlTop.png" width="60%" height="100%"/><br>
